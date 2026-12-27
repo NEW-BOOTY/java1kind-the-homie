@@ -1,0 +1,10 @@
+{
+ "name": "confident",
+ "params": {
+  "smile": 0.4,
+  "brow_L_y": -0.2,
+  "head_y": -0.12,
+  "head_x": 0.1
+ },
+ "viseme": "wide_smile"
+}

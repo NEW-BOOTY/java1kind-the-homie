@@ -1,0 +1,12 @@
+{
+ "name": "laughing",
+ "params": {
+  "smile": 1.0,
+  "cheek": 0.8,
+  "jaw_open": 0.7,
+  "blink": 0.35,
+  "head_z": 0.12,
+  "head_y": -0.2
+ },
+ "viseme": "open"
+}

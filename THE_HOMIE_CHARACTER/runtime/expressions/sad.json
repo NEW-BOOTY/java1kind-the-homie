@@ -1,0 +1,12 @@
+{
+ "name": "sad",
+ "params": {
+  "brow_L_y": 0.3,
+  "brow_R_y": 0.3,
+  "brow_L_a": 0.5,
+  "brow_R_a": -0.5,
+  "smile": -0.5,
+  "head_y": 0.2
+ },
+ "viseme": "closed"
+}

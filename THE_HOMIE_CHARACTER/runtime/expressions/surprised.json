@@ -1,0 +1,10 @@
+{
+ "name": "surprised",
+ "params": {
+  "brow_L_y": 0.8,
+  "brow_R_y": 0.8,
+  "jaw_open": 0.6,
+  "head_y": -0.2
+ },
+ "viseme": "O"
+}

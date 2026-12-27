@@ -1,0 +1,10 @@
+{
+ "name": "thinking",
+ "params": {
+  "brow_L_y": -0.2,
+  "eye_x": -0.4,
+  "head_z": -0.12,
+  "blink": 0.15
+ },
+ "viseme": "closed"
+}

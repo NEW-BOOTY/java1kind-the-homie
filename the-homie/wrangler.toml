@@ -1,0 +1,11 @@
+# Copyright © 2026 Devin B. Royal. All Rights Reserved.
+name = "j1k-the-homie"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+routes = [{ pattern = "the-homie.java1kind.xyz/*", zone_name = "java1kind.xyz" }]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "j1k-ai-bridge"  # shared: account D1 limit 10 reached (7406); tables prefixed the_homie_
+# database_id 58d33597-3961-4ebb-9952-b5b03ff490b4 (see deploy-state.json)
+# Copyright © 2026 Devin B. Royal. All Rights Reserved.

@@ -1,0 +1,409 @@
+{
+  "name": "THE HOMIE",
+  "version": "1.0.2",
+  "copyright": "Copyright (c) Devin B. Royal. All Rights Reserved.",
+  "canvas": [
+    720,
+    1600
+  ],
+  "counts": {
+    "rig_parts": 24,
+    "parameters": 30,
+    "expressions": 15,
+    "motions": 15,
+    "visemes": 12,
+    "files": 125
+  },
+  "parts": [
+    {
+      "name": "torso",
+      "parent": null,
+      "file": "torso.png",
+      "z": 10
+    },
+    {
+      "name": "head",
+      "parent": "torso",
+      "file": null,
+      "z": 20
+    },
+    {
+      "name": "face_base",
+      "parent": "head",
+      "file": "face_base.png",
+      "z": 21
+    },
+    {
+      "name": "jaw",
+      "parent": "head",
+      "file": "jaw.png",
+      "z": 22
+    },
+    {
+      "name": "mouth",
+      "parent": "head",
+      "file": null,
+      "z": 23
+    },
+    {
+      "name": "iris_L",
+      "parent": "head",
+      "file": "iris_L.png",
+      "z": 24
+    },
+    {
+      "name": "iris_R",
+      "parent": "head",
+      "file": "iris_R.png",
+      "z": 24
+    },
+    {
+      "name": "lid_L",
+      "parent": "head",
+      "file": "lid_L.png",
+      "z": 25
+    },
+    {
+      "name": "lid_R",
+      "parent": "head",
+      "file": "lid_R.png",
+      "z": 25
+    },
+    {
+      "name": "brow_L",
+      "parent": "head",
+      "file": "brow_L.png",
+      "z": 26
+    },
+    {
+      "name": "brow_R",
+      "parent": "head",
+      "file": "brow_R.png",
+      "z": 26
+    },
+    {
+      "name": "cap",
+      "parent": "head",
+      "file": "cap.png",
+      "z": 27
+    },
+    {
+      "name": "upper_arm_L",
+      "parent": "torso",
+      "file": "upper_arm_L.png",
+      "z": 8
+    },
+    {
+      "name": "upper_arm_R",
+      "parent": "torso",
+      "file": "upper_arm_R.png",
+      "z": 8
+    },
+    {
+      "name": "forearm_L",
+      "parent": "upper_arm_L",
+      "file": "forearm_L.png",
+      "z": 11
+    },
+    {
+      "name": "forearm_R",
+      "parent": "upper_arm_R",
+      "file": "forearm_R.png",
+      "z": 11
+    },
+    {
+      "name": "hand_L",
+      "parent": "forearm_L",
+      "file": "hand_L.png",
+      "z": 12
+    },
+    {
+      "name": "hand_R",
+      "parent": "forearm_R",
+      "file": "hand_R.png",
+      "z": 12
+    },
+    {
+      "name": "thigh_L",
+      "parent": "torso",
+      "file": "thigh_L.png",
+      "z": 5
+    },
+    {
+      "name": "thigh_R",
+      "parent": "torso",
+      "file": "thigh_R.png",
+      "z": 5
+    },
+    {
+      "name": "shin_L",
+      "parent": "thigh_L",
+      "file": "shin_L.png",
+      "z": 6
+    },
+    {
+      "name": "shin_R",
+      "parent": "thigh_R",
+      "file": "shin_R.png",
+      "z": 6
+    },
+    {
+      "name": "shoe_L",
+      "parent": "shin_L",
+      "file": "shoe_L.png",
+      "z": 7
+    },
+    {
+      "name": "shoe_R",
+      "parent": "shin_R",
+      "file": "shoe_R.png",
+      "z": 7
+    }
+  ],
+  "parameters": [
+    "head_x",
+    "head_y",
+    "head_z",
+    "brow_L_y",
+    "brow_R_y",
+    "brow_L_a",
+    "brow_R_a",
+    "blink",
+    "eye_x",
+    "eye_y",
+    "jaw_open",
+    "mouth_open",
+    "smile",
+    "cheek",
+    "torso_x",
+    "breath",
+    "hip_sway",
+    "shoulder_L",
+    "shoulder_R",
+    "elbow_L",
+    "elbow_R",
+    "wrist_L",
+    "wrist_R",
+    "knee_L",
+    "knee_R",
+    "ankle_L",
+    "ankle_R",
+    "scale",
+    "pos_x",
+    "pos_y"
+  ],
+  "expressions": [
+    "concerned",
+    "confident",
+    "confused",
+    "curious",
+    "excited",
+    "happy",
+    "laughing",
+    "listening",
+    "neutral",
+    "sad",
+    "serious",
+    "sleeping",
+    "speaking",
+    "surprised",
+    "thinking"
+  ],
+  "motions": [
+    "celebration",
+    "error",
+    "greeting",
+    "idle",
+    "laughing",
+    "listening",
+    "notification",
+    "shutdown",
+    "sleeping",
+    "speaking",
+    "startup",
+    "thinking",
+    "waking",
+    "walking",
+    "waving"
+  ],
+  "visemes": {
+    "closed": {
+      "file": "closed.png",
+      "provenance": "hero mouth crop (neutral closed)"
+    },
+    "A": {
+      "file": "A.png",
+      "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 1.0"
+    },
+    "E": {
+      "file": "E.png",
+      "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 1.28"
+    },
+    "I": {
+      "file": "I.png",
+      "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 1.2"
+    },
+    "O": {
+      "file": "O.png",
+      "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 0.8"
+    },
+    "U": {
+      "file": "U.png",
+      "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 0.62"
+    },
+    "MBP": {
+      "file": "MBP.png",
+      "provenance": "warp: hero closed, vertically pressed (M/B/P)"
+    },
+    "FV": {
+      "file": "FV.png",
+      "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 1.0"
+    },
+    "L": {
+      "file": "L.png",
+      "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 0.95"
+    },
+    "wide_smile": {
+      "file": "wide_smile.png",
+      "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 1.32"
+    },
+    "open": {
+      "file": "open.png",
+      "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 1.0"
+    },
+    "rounded": {
+      "file": "rounded.png",
+      "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 0.85"
+    }
+  },
+  "files": [
+    "LICENSE_AND_RIGHTS.md",
+    "README.md",
+    "RIGGING_BLOCKER_AND_FALLBACK.md",
+    "animations/celebration.json",
+    "animations/error.json",
+    "animations/greeting.json",
+    "animations/idle.json",
+    "animations/laughing.json",
+    "animations/listening.json",
+    "animations/notification.json",
+    "animations/shutdown.json",
+    "animations/sleeping.json",
+    "animations/speaking.json",
+    "animations/startup.json",
+    "animations/thinking.json",
+    "animations/waking.json",
+    "animations/walking.json",
+    "animations/waving.json",
+    "integration/__pycache__/homie_widget.cpython-312.pyc",
+    "integration/homie_runtime/__init__.py",
+    "integration/homie_runtime/__pycache__/__init__.cpython-312.pyc",
+    "integration/homie_runtime/__pycache__/adapter.cpython-312.pyc",
+    "integration/homie_runtime/__pycache__/expressions.cpython-312.pyc",
+    "integration/homie_runtime/__pycache__/lipsync.cpython-312.pyc",
+    "integration/homie_runtime/__pycache__/motions.cpython-312.pyc",
+    "integration/homie_runtime/__pycache__/rig.cpython-312.pyc",
+    "integration/homie_runtime/adapter.py",
+    "integration/homie_runtime/expressions.py",
+    "integration/homie_runtime/lipsync.py",
+    "integration/homie_runtime/motions.py",
+    "integration/homie_runtime/rig.py",
+    "integration/homie_widget.py",
+    "runtime/expressions/concerned.json",
+    "runtime/expressions/confident.json",
+    "runtime/expressions/confused.json",
+    "runtime/expressions/curious.json",
+    "runtime/expressions/excited.json",
+    "runtime/expressions/happy.json",
+    "runtime/expressions/laughing.json",
+    "runtime/expressions/listening.json",
+    "runtime/expressions/neutral.json",
+    "runtime/expressions/sad.json",
+    "runtime/expressions/serious.json",
+    "runtime/expressions/sleeping.json",
+    "runtime/expressions/speaking.json",
+    "runtime/expressions/surprised.json",
+    "runtime/expressions/thinking.json",
+    "runtime/lipsync_test_cues.json",
+    "runtime/rig.json",
+    "runtime/textures/brow_L.png",
+    "runtime/textures/brow_R.png",
+    "runtime/textures/cap.png",
+    "runtime/textures/face_base.png",
+    "runtime/textures/forearm_L.png",
+    "runtime/textures/forearm_R.png",
+    "runtime/textures/hand_L.png",
+    "runtime/textures/hand_R.png",
+    "runtime/textures/iris_L.png",
+    "runtime/textures/iris_R.png",
+    "runtime/textures/jaw.png",
+    "runtime/textures/lid_L.png",
+    "runtime/textures/lid_R.png",
+    "runtime/textures/mouths/A.png",
+    "runtime/textures/mouths/E.png",
+    "runtime/textures/mouths/FV.png",
+    "runtime/textures/mouths/I.png",
+    "runtime/textures/mouths/L.png",
+    "runtime/textures/mouths/MBP.png",
+    "runtime/textures/mouths/O.png",
+    "runtime/textures/mouths/U.png",
+    "runtime/textures/mouths/closed.png",
+    "runtime/textures/mouths/open.png",
+    "runtime/textures/mouths/rounded.png",
+    "runtime/textures/mouths/visemes.json",
+    "runtime/textures/mouths/wide_smile.png",
+    "runtime/textures/shin_L.png",
+    "runtime/textures/shin_R.png",
+    "runtime/textures/shoe_L.png",
+    "runtime/textures/shoe_R.png",
+    "runtime/textures/thigh_L.png",
+    "runtime/textures/thigh_R.png",
+    "runtime/textures/torso.png",
+    "runtime/textures/upper_arm_L.png",
+    "runtime/textures/upper_arm_R.png",
+    "source/layered/the_homie.psd",
+    "source/mouths/A.png",
+    "source/mouths/E.png",
+    "source/mouths/FV.png",
+    "source/mouths/I.png",
+    "source/mouths/L.png",
+    "source/mouths/MBP.png",
+    "source/mouths/O.png",
+    "source/mouths/U.png",
+    "source/mouths/closed.png",
+    "source/mouths/open.png",
+    "source/mouths/rounded.png",
+    "source/mouths/visemes.json",
+    "source/mouths/wide_smile.png",
+    "source/parts_png/body_meta.json",
+    "source/parts_png/brow_L.png",
+    "source/parts_png/brow_R.png",
+    "source/parts_png/cap.png",
+    "source/parts_png/face_base.png",
+    "source/parts_png/forearm_L.png",
+    "source/parts_png/forearm_R.png",
+    "source/parts_png/hand_L.png",
+    "source/parts_png/hand_R.png",
+    "source/parts_png/head_meta.json",
+    "source/parts_png/iris_L.png",
+    "source/parts_png/iris_R.png",
+    "source/parts_png/jaw.png",
+    "source/parts_png/lid_L.png",
+    "source/parts_png/lid_R.png",
+    "source/parts_png/shin_L.png",
+    "source/parts_png/shin_R.png",
+    "source/parts_png/shoe_L.png",
+    "source/parts_png/shoe_R.png",
+    "source/parts_png/thigh_L.png",
+    "source/parts_png/thigh_R.png",
+    "source/parts_png/torso.png",
+    "source/parts_png/upper_arm_L.png",
+    "source/parts_png/upper_arm_R.png",
+    "tests/test_assets.py",
+    "tests/test_integration.py",
+    "tests/test_rig.py"
+  ],
+  "file_count": 144,
+  "acceptance_report": "documentation/ACCEPTANCE_REPORT.md",
+  "tests_passed": "27/27 (executed 2026-10-16, repair pass 2)"
+}

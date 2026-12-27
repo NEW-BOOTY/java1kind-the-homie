@@ -1,0 +1,8 @@
+{
+ "name": "speaking",
+ "params": {
+  "jaw_open": 0.25,
+  "brow_L_y": 0.1
+ },
+ "viseme": null
+}

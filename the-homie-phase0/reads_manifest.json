@@ -1,0 +1,24 @@
+{
+  "read_ok": {
+    "ai_companion_platform/README.md": "4181 chars -> reads/platform_README.md",
+    "ai_companion_platform/pyproject.toml": "889 chars -> reads/pyproject.toml",
+    "ai_companion_platform/requirements.txt": "700 chars -> reads/requirements.txt",
+    "ai_companion_platform/main.py": "743 chars -> reads/main.py",
+    "ai_companion_platform/docs/BUILD_FROM_SOURCE.md": "3060 chars -> reads/docs_BUILD_FROM_SOURCE.md (docs/ sample; full docs listing in inventory.json)",
+    "ai_companion_platform/release_evidence/FEATURE_TRUTH_MATRIX.md": "6726 chars -> reads/release_evidence_FEATURE_TRUTH_MATRIX.md",
+    "ai_companion_platform/release_evidence/TEST_EXECUTION_REPORT.md": "3726 chars -> reads/release_evidence_TEST_EXECUTION_REPORT.md",
+    "ai_companion_platform/release_evidence/KNOWN_LIMITATIONS.md": "3457 chars -> reads/release_evidence_KNOWN_LIMITATIONS.md"
+  },
+  "read_failed_after_retries": {
+    "The_Homie.md": "timeout x3, then 502 x3 across two passes",
+    "Portable Lifelong AI Companion.md": "502 across two passes",
+    "CHARACTER_ENGINEERING.md": "502, then 530/1033 across two passes",
+    "Setup-homie.md": "502/530 across two passes plus 2 extra single attempts"
+  },
+  "skipped_per_scope": {
+    "Bootstrap-prompt.md": "prompt/instruction file - skipped, noted",
+    "Pyscrtipt-prompt.md": "prompt/instruction file - skipped, noted",
+    "Execute-run-verify.md": "prompt/instruction file - skipped, noted",
+    "bootstrap.py / bootstrap_homie.py / Python_homie.py": "large top-level bootstraps (181080 / 80658 / 122343 bytes) - not read in detail per scope; purpose from filenames/docs only; not executed"
+  }
+}

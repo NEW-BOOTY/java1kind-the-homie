@@ -1,0 +1,10 @@
+{
+ "name": "serious",
+ "params": {
+  "brow_L_y": -0.5,
+  "brow_R_y": -0.5,
+  "smile": -0.25,
+  "eye_y": 0.1
+ },
+ "viseme": "closed"
+}

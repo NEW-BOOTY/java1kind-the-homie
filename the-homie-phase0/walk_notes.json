@@ -1,0 +1,9 @@
+{
+  "notes": [],
+  "failures": [
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie",
+      "error": "Bridge API 502 on GET /files/list?path=%2FVolumes%2FINTELLECTUAL-PROPERTY%2FBig-Homie: error code: 502\n"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "repository": "NEW-BOOTY/java1kind-the-homie",
+  "asset_id": "J1K-0020",
+  "canonical_name": "THE HOMIE\u2122",
+  "created_by": "Devin B. Royal",
+  "copyright": "Copyright \u00a9 2026 Devin B. Royal. All Rights Reserved.",
+  "visibility": "public",
+  "mapping_confidence": "composite",
+  "components": [
+    {
+      "source": "the-homie-phase0",
+      "destination": "the-homie-phase0",
+      "files": 21
+    },
+    {
+      "source": "the-homie-character/THE_HOMIE_CHARACTER",
+      "destination": "THE_HOMIE_CHARACTER",
+      "files": 130
+    },
+    {
+      "source": "functional-platforms-20261212/projects/the-homie",
+      "destination": "the-homie",
+      "files": 8
+    }
+  ],
+  "exclusions": [
+    "credentials and private keys",
+    "environment files except examples/templates",
+    "runtime state and databases",
+    "dependency directories",
+    "logs, backups, archives, and generated build caches",
+    "files over 50 MB"
+  ]
+}

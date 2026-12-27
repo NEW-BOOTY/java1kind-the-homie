@@ -1,0 +1,110 @@
+{
+ "closed": {
+  "file": "closed.png",
+  "size": [
+   96,
+   42
+  ],
+  "provenance": "hero mouth crop (neutral closed)",
+  "anchor_y": 25
+ },
+ "A": {
+  "file": "A.png",
+  "size": [
+   65,
+   49
+  ],
+  "anchor_y": 25,
+  "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 1.0"
+ },
+ "E": {
+  "file": "E.png",
+  "size": [
+   83,
+   49
+  ],
+  "anchor_y": 25,
+  "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 1.28"
+ },
+ "I": {
+  "file": "I.png",
+  "size": [
+   78,
+   49
+  ],
+  "anchor_y": 25,
+  "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 1.2"
+ },
+ "O": {
+  "file": "O.png",
+  "size": [
+   52,
+   49
+  ],
+  "anchor_y": 25,
+  "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 0.8"
+ },
+ "U": {
+  "file": "U.png",
+  "size": [
+   40,
+   49
+  ],
+  "anchor_y": 25,
+  "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 0.62"
+ },
+ "MBP": {
+  "file": "MBP.png",
+  "size": [
+   96,
+   26
+  ],
+  "provenance": "warp: hero closed, vertically pressed (M/B/P)",
+  "anchor_y": 13
+ },
+ "FV": {
+  "file": "FV.png",
+  "size": [
+   65,
+   49
+  ],
+  "anchor_y": 25,
+  "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 1.0"
+ },
+ "L": {
+  "file": "L.png",
+  "size": [
+   61,
+   49
+  ],
+  "anchor_y": 25,
+  "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 0.95"
+ },
+ "wide_smile": {
+  "file": "wide_smile.png",
+  "size": [
+   85,
+   49
+  ],
+  "anchor_y": 25,
+  "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 1.32"
+ },
+ "open": {
+  "file": "open.png",
+  "size": [
+   65,
+   49
+  ],
+  "anchor_y": 25,
+  "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 1.0"
+ },
+ "rounded": {
+  "file": "rounded.png",
+  "size": [
+   55,
+   49
+  ],
+  "anchor_y": 25,
+  "provenance": "hero closed mouth + cavity ellipse (no warp); wscale 0.85"
+ }
+}

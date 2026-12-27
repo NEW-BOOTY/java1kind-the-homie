@@ -1,0 +1,575 @@
+{
+  "meta": {
+    "name": "THE HOMIE",
+    "version": "1.0.0",
+    "copyright": "Copyright (c) Devin B. Royal. All Rights Reserved.",
+    "canvas": [
+      720,
+      1600
+    ],
+    "notes": "Independent JSON parameter rig. Not Live2D. Head turn is a 2.5D approximation."
+  },
+  "parts": {
+    "torso": {
+      "parent": null,
+      "file": "torso.png",
+      "pos": [
+        340,
+        474
+      ],
+      "pivot": [
+        207,
+        60
+      ],
+      "anchor_parent": [
+        340,
+        474
+      ],
+      "z": 10
+    },
+    "head": {
+      "parent": "torso",
+      "file": null,
+      "pos": [
+        190,
+        100
+      ],
+      "pivot": [
+        173,
+        290
+      ],
+      "anchor_parent": [
+        190,
+        100
+      ],
+      "z": 20
+    },
+    "face_base": {
+      "parent": "head",
+      "file": "face_base.png",
+      "pos": [
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchor_parent": [
+        0,
+        0
+      ],
+      "z": 21
+    },
+    "jaw": {
+      "parent": "head",
+      "file": "jaw.png",
+      "pos": [
+        91,
+        292
+      ],
+      "pivot": [
+        118,
+        11
+      ],
+      "anchor_parent": [
+        209,
+        303
+      ],
+      "z": 22
+    },
+    "mouth": {
+      "parent": "head",
+      "file": null,
+      "pos": [
+        0,
+        0
+      ],
+      "pivot": [
+        0,
+        0
+      ],
+      "anchor_parent": [
+        207,
+        288
+      ],
+      "z": 23,
+      "dynamic": "viseme"
+    },
+    "iris_L": {
+      "parent": "head",
+      "file": "iris_L.png",
+      "pos": [
+        117,
+        185
+      ],
+      "pivot": [
+        25,
+        25
+      ],
+      "anchor_parent": [
+        142,
+        210
+      ],
+      "z": 24
+    },
+    "iris_R": {
+      "parent": "head",
+      "file": "iris_R.png",
+      "pos": [
+        250,
+        185
+      ],
+      "pivot": [
+        25,
+        25
+      ],
+      "anchor_parent": [
+        275,
+        210
+      ],
+      "z": 24
+    },
+    "lid_L": {
+      "parent": "head",
+      "file": "lid_L.png",
+      "pos": [
+        90,
+        179
+      ],
+      "pivot": [
+        54,
+        31
+      ],
+      "anchor_parent": [
+        144,
+        210
+      ],
+      "z": 25
+    },
+    "lid_R": {
+      "parent": "head",
+      "file": "lid_R.png",
+      "pos": [
+        222,
+        179
+      ],
+      "pivot": [
+        54,
+        31
+      ],
+      "anchor_parent": [
+        276,
+        210
+      ],
+      "z": 25
+    },
+    "brow_L": {
+      "parent": "head",
+      "file": "brow_L.png",
+      "pos": [
+        93,
+        151
+      ],
+      "pivot": [
+        51,
+        23
+      ],
+      "anchor_parent": [
+        144,
+        174
+      ],
+      "z": 26
+    },
+    "brow_R": {
+      "parent": "head",
+      "file": "brow_R.png",
+      "pos": [
+        226,
+        151
+      ],
+      "pivot": [
+        51,
+        23
+      ],
+      "anchor_parent": [
+        277,
+        174
+      ],
+      "z": 26
+    },
+    "cap": {
+      "parent": "head",
+      "file": "cap.png",
+      "pos": [
+        33,
+        0
+      ],
+      "pivot": [
+        209,
+        80
+      ],
+      "anchor_parent": [
+        242,
+        80
+      ],
+      "z": 27
+    },
+    "upper_arm_L": {
+      "parent": "torso",
+      "file": "upper_arm_L.png",
+      "pos": [
+        45.0,
+        30.0
+      ],
+      "pivot": [
+        71.5,
+        33.0
+      ],
+      "anchor_parent": [
+        45.0,
+        30.0
+      ],
+      "z": 11
+    },
+    "upper_arm_R": {
+      "parent": "torso",
+      "file": "upper_arm_R.png",
+      "pos": [
+        375.0,
+        30.0
+      ],
+      "pivot": [
+        60.5,
+        27.5
+      ],
+      "anchor_parent": [
+        375.0,
+        30.0
+      ],
+      "z": 11
+    },
+    "forearm_L": {
+      "parent": "upper_arm_L",
+      "file": "forearm_L.png",
+      "pos": [
+        68.2,
+        396.0
+      ],
+      "pivot": [
+        49.0,
+        176.0
+      ],
+      "anchor_parent": [
+        68.2,
+        396.0
+      ],
+      "z": 12
+    },
+    "forearm_R": {
+      "parent": "upper_arm_R",
+      "file": "forearm_R.png",
+      "pos": [
+        55.0,
+        390.5
+      ],
+      "pivot": [
+        44.0,
+        176.0
+      ],
+      "anchor_parent": [
+        55.0,
+        390.5
+      ],
+      "z": 12
+    },
+    "hand_L": {
+      "parent": "forearm_L",
+      "file": "hand_L.png",
+      "pos": [
+        50.1,
+        341.0
+      ],
+      "pivot": [
+        50.6,
+        16.5
+      ],
+      "anchor_parent": [
+        50.1,
+        341.0
+      ],
+      "z": 13
+    },
+    "hand_R": {
+      "parent": "forearm_R",
+      "file": "hand_R.png",
+      "pos": [
+        42.9,
+        341.0
+      ],
+      "pivot": [
+        48.4,
+        16.5
+      ],
+      "anchor_parent": [
+        42.9,
+        341.0
+      ],
+      "z": 13
+    },
+    "thigh_L": {
+      "parent": "torso",
+      "file": "thigh_L.png",
+      "pos": [
+        130.0,
+        460.0
+      ],
+      "pivot": [
+        93.5,
+        38.5
+      ],
+      "anchor_parent": [
+        130.0,
+        460.0
+      ],
+      "z": 5
+    },
+    "thigh_R": {
+      "parent": "torso",
+      "file": "thigh_R.png",
+      "pos": [
+        290.0,
+        460.0
+      ],
+      "pivot": [
+        93.5,
+        38.5
+      ],
+      "anchor_parent": [
+        290.0,
+        460.0
+      ],
+      "z": 5
+    },
+    "shin_L": {
+      "parent": "thigh_L",
+      "file": "shin_L.png",
+      "pos": [
+        93.5,
+        277.5
+      ],
+      "pivot": [
+        88.0,
+        22.0
+      ],
+      "anchor_parent": [
+        93.5,
+        277.5
+      ],
+      "z": 6
+    },
+    "shin_R": {
+      "parent": "thigh_R",
+      "file": "shin_R.png",
+      "pos": [
+        93.5,
+        277.5
+      ],
+      "pivot": [
+        88.0,
+        22.0
+      ],
+      "anchor_parent": [
+        93.5,
+        277.5
+      ],
+      "z": 6
+    },
+    "shoe_L": {
+      "parent": "shin_L",
+      "file": "shoe_L.png",
+      "pos": [
+        5.5,
+        190.0
+      ],
+      "pivot": [
+        110.0,
+        71.5
+      ],
+      "anchor_parent": [
+        5.5,
+        190.0
+      ],
+      "z": 7
+    },
+    "shoe_R": {
+      "parent": "shin_R",
+      "file": "shoe_R.png",
+      "pos": [
+        143.0,
+        190.0
+      ],
+      "pivot": [
+        121.0,
+        71.5
+      ],
+      "anchor_parent": [
+        143.0,
+        190.0
+      ],
+      "z": 7
+    }
+  },
+  "parameters": {
+    "head_x": [
+      -1,
+      1,
+      0
+    ],
+    "head_y": [
+      -1,
+      1,
+      0
+    ],
+    "head_z": [
+      -1,
+      1,
+      0
+    ],
+    "brow_L_y": [
+      -1,
+      1,
+      0
+    ],
+    "brow_R_y": [
+      -1,
+      1,
+      0
+    ],
+    "brow_L_a": [
+      -1,
+      1,
+      0
+    ],
+    "brow_R_a": [
+      -1,
+      1,
+      0
+    ],
+    "blink": [
+      0,
+      1,
+      0
+    ],
+    "eye_x": [
+      -1,
+      1,
+      0
+    ],
+    "eye_y": [
+      -1,
+      1,
+      0
+    ],
+    "jaw_open": [
+      0,
+      1,
+      0
+    ],
+    "mouth_open": [
+      0,
+      1,
+      0
+    ],
+    "smile": [
+      -1,
+      1,
+      0
+    ],
+    "cheek": [
+      0,
+      1,
+      0
+    ],
+    "torso_x": [
+      -1,
+      1,
+      0
+    ],
+    "breath": [
+      0,
+      1,
+      0
+    ],
+    "hip_sway": [
+      -1,
+      1,
+      0
+    ],
+    "shoulder_L": [
+      -1,
+      1,
+      0
+    ],
+    "shoulder_R": [
+      -1,
+      1,
+      0
+    ],
+    "elbow_L": [
+      0,
+      1,
+      0.08
+    ],
+    "elbow_R": [
+      0,
+      1,
+      0.08
+    ],
+    "wrist_L": [
+      -1,
+      1,
+      0
+    ],
+    "wrist_R": [
+      -1,
+      1,
+      0
+    ],
+    "knee_L": [
+      0,
+      1,
+      0
+    ],
+    "knee_R": [
+      0,
+      1,
+      0
+    ],
+    "ankle_L": [
+      -1,
+      1,
+      0
+    ],
+    "ankle_R": [
+      -1,
+      1,
+      0
+    ],
+    "scale": [
+      0.2,
+      3.0,
+      1.0
+    ],
+    "pos_x": [
+      -800,
+      800,
+      0
+    ],
+    "pos_y": [
+      -800,
+      800,
+      0
+    ]
+  }
+}

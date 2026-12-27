@@ -1,0 +1,11 @@
+{
+ "name": "concerned",
+ "params": {
+  "brow_L_y": -0.4,
+  "brow_R_y": -0.4,
+  "brow_L_a": -0.3,
+  "brow_R_a": 0.3,
+  "smile": -0.2
+ },
+ "viseme": "FV"
+}

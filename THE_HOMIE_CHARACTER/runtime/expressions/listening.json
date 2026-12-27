@@ -1,0 +1,10 @@
+{
+ "name": "listening",
+ "params": {
+  "brow_L_y": 0.2,
+  "head_z": 0.15,
+  "eye_x": -0.2,
+  "head_x": -0.1
+ },
+ "viseme": "closed"
+}

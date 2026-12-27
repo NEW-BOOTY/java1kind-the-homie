@@ -1,0 +1,11 @@
+{
+ "name": "excited",
+ "params": {
+  "smile": 1.0,
+  "brow_L_y": 0.5,
+  "brow_R_y": 0.5,
+  "breath": 0.3,
+  "head_y": -0.15
+ },
+ "viseme": "open"
+}

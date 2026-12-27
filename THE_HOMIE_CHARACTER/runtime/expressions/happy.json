@@ -1,0 +1,10 @@
+{
+ "name": "happy",
+ "params": {
+  "smile": 0.8,
+  "cheek": 0.5,
+  "brow_L_y": 0.15,
+  "brow_R_y": 0.15
+ },
+ "viseme": "wide_smile"
+}

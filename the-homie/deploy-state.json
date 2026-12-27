@@ -1,0 +1,13 @@
+{
+  "slug": "the-homie",
+  "host": "the-homie.java1kind.xyz",
+  "url": "https://the-homie.java1kind.xyz/",
+  "worker": "j1k-the-homie",
+  "d1_name": "j1k-ai-bridge (shared; account D1 limit 10 reached, error 7406)",
+  "d1_id": "58d33597-3961-4ebb-9952-b5b03ff490b4",
+  "table_prefix": "the_homie_",
+  "route_id": "9b23fcad014949abb6d0ca817aff51a0",
+  "pattern": "the-homie.java1kind.xyz/*",
+  "dns_id": "9a9e72f59e4b216d44d040fb09849118",
+  "dns_type": "AAAA"
+}

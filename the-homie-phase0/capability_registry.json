@@ -1,0 +1,845 @@
+[
+  {
+    "id": "homie---root--",
+    "name": "companion (package root)",
+    "description": "Package entry: __init__.py, __main__.py \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion",
+    "files": [
+      "__init__.py",
+      "__main__.py"
+    ],
+    "file_count": 2,
+    "total_bytes": 1530,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-acceptance",
+    "name": "companion.acceptance",
+    "description": "Hardware/production acceptance checks (hardware.py, production.py) \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/acceptance",
+    "files": [
+      "acceptance/__init__.py",
+      "acceptance/hardware.py",
+      "acceptance/production.py"
+    ],
+    "file_count": 3,
+    "total_bytes": 12195,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-ai",
+    "name": "companion.ai",
+    "description": "AI inference layer (15 files: offline/cloud/base, inference+worker, model_registry/loader, supervisor, switching, prompt, context, benchmark, hardware, provider_manager). README (read) states local GGUF via llama-cpp-python and optional Anthropic/OpenAI cloud; KNOWN_LIMITATIONS (read) classifies cloud provider testing BLOCKED_EXTERNAL (paid credentials) and real-model CI BLOCKED_EXTERNAL",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/ai",
+    "files": [
+      "ai/__init__.py",
+      "ai/base.py",
+      "ai/benchmark.py",
+      "ai/cloud.py",
+      "ai/context.py",
+      "ai/hardware.py",
+      "ai/inference.py",
+      "ai/inference_worker.py",
+      "ai/model_loader.py",
+      "ai/model_registry.py",
+      "ai/offline.py",
+      "ai/prompt.py",
+      "ai/provider_manager.py",
+      "ai/supervisor.py",
+      "ai/switching.py"
+    ],
+    "file_count": 15,
+    "total_bytes": 52070,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [
+        "test_avatar_ai.py",
+        "test_inference_supervisor.py",
+        "test_offline_integration.py",
+        "test_model_qualification.py"
+      ],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": {
+      "source": "ai_companion_platform/release_evidence/TEST_EXECUTION_REPORT.md (read in this audit)",
+      "report_claim": "Executed 2026-10-04, macOS darwin, Python 3.13.15, pytest 9.1.1; suite total 203 passed / 3 skipped / 0 failed / 206 total, 44.49s",
+      "module_test_files": "test_inference_supervisor.py + test_offline_integration.py + test_model_qualification.py",
+      "tests": 9,
+      "passed_per_report": 6,
+      "skipped_per_report": 3,
+      "audit_note": "This is a self-authored report read as a document. This audit did NOT run the tests, did not see raw pytest logs, and does not independently corroborate the counts. Classification therefore remains IMPLEMENTED_UNVERIFIED (audit-unverified), with the report recorded as supporting evidence."
+    }
+  },
+  {
+    "id": "homie-analytics",
+    "name": "companion.analytics",
+    "description": "Analytics tracker (tracker.py) \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/analytics",
+    "files": [
+      "analytics/__init__.py",
+      "analytics/tracker.py"
+    ],
+    "file_count": 2,
+    "total_bytes": 1865,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-avatar",
+    "name": "companion.avatar",
+    "description": "Avatar subsystem: animation, asset_manager, controller, interaction, overlay, registry, state \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/avatar",
+    "files": [
+      "avatar/__init__.py",
+      "avatar/animation.py",
+      "avatar/asset_manager.py",
+      "avatar/controller.py",
+      "avatar/interaction.py",
+      "avatar/overlay.py",
+      "avatar/registry.py",
+      "avatar/state.py"
+    ],
+    "file_count": 8,
+    "total_bytes": 18327,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [
+        "test_avatar_ai.py"
+      ],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": {
+      "source": "ai_companion_platform/release_evidence/TEST_EXECUTION_REPORT.md (read in this audit)",
+      "report_claim": "Executed 2026-10-04, macOS darwin, Python 3.13.15, pytest 9.1.1; suite total 203 passed / 3 skipped / 0 failed / 206 total, 44.49s",
+      "module_test_files": "test_avatar_ai.py",
+      "tests": 5,
+      "passed_per_report": 5,
+      "skipped_per_report": 0,
+      "audit_note": "This is a self-authored report read as a document. This audit did NOT run the tests, did not see raw pytest logs, and does not independently corroborate the counts. Classification therefore remains IMPLEMENTED_UNVERIFIED (audit-unverified), with the report recorded as supporting evidence."
+    }
+  },
+  {
+    "id": "homie-backup",
+    "name": "companion.backup",
+    "description": "Backup manager (manager.py) \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/backup",
+    "files": [
+      "backup/__init__.py",
+      "backup/manager.py"
+    ],
+    "file_count": 2,
+    "total_bytes": 8483,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-config",
+    "name": "companion.config",
+    "description": "Configuration defaults + loader \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/config",
+    "files": [
+      "config/__init__.py",
+      "config/defaults.py",
+      "config/loader.py"
+    ],
+    "file_count": 3,
+    "total_bytes": 6501,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-conversation",
+    "name": "companion.conversation",
+    "description": "Conversation controller \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/conversation",
+    "files": [
+      "conversation/__init__.py",
+      "conversation/controller.py"
+    ],
+    "file_count": 2,
+    "total_bytes": 3805,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-core",
+    "name": "companion.core",
+    "description": "Core runtime: app, cli, events, fsutil, paths, storage_lock \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/core",
+    "files": [
+      "core/__init__.py",
+      "core/app.py",
+      "core/cli.py",
+      "core/events.py",
+      "core/fsutil.py",
+      "core/paths.py",
+      "core/storage_lock.py"
+    ],
+    "file_count": 7,
+    "total_bytes": 27465,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-database",
+    "name": "companion.database",
+    "description": "Database manager + schema (8 SQLite DB files also present at platform database/) \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/database",
+    "files": [
+      "database/__init__.py",
+      "database/manager.py",
+      "database/schema.py"
+    ],
+    "file_count": 3,
+    "total_bytes": 17515,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [
+        "test_database.py"
+      ],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": {
+      "source": "ai_companion_platform/release_evidence/TEST_EXECUTION_REPORT.md (read in this audit)",
+      "report_claim": "Executed 2026-10-04, macOS darwin, Python 3.13.15, pytest 9.1.1; suite total 203 passed / 3 skipped / 0 failed / 206 total, 44.49s",
+      "module_test_files": "test_database.py",
+      "tests": 2,
+      "passed_per_report": 2,
+      "skipped_per_report": 0,
+      "audit_note": "This is a self-authored report read as a document. This audit did NOT run the tests, did not see raw pytest logs, and does not independently corroborate the counts. Classification therefore remains IMPLEMENTED_UNVERIFIED (audit-unverified), with the report recorded as supporting evidence."
+    }
+  },
+  {
+    "id": "homie-deployment",
+    "name": "companion.deployment",
+    "description": "Deployment/release helper (release.py) \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/deployment",
+    "files": [
+      "deployment/__init__.py",
+      "deployment/release.py"
+    ],
+    "file_count": 2,
+    "total_bytes": 1913,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-desktop",
+    "name": "companion.desktop",
+    "description": "Desktop GUI: PySide6 confirmed as a dependency in pyproject.toml/requirements.txt actually read (PySide6>=6.10,<6.11); application.py (20,797 B) + rendering.py inventoried; README (read) describes a desktop app with avatar, push-to-talk mic button, first-run wizard \u2014 README claims, not audit-verified runtime",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/desktop",
+    "files": [
+      "desktop/__init__.py",
+      "desktop/application.py",
+      "desktop/rendering.py"
+    ],
+    "file_count": 3,
+    "total_bytes": 22128,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [
+        "test_desktop_rendering.py",
+        "test_phase4_desktop_security.py"
+      ],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": {
+      "source": "ai_companion_platform/release_evidence/TEST_EXECUTION_REPORT.md (read in this audit)",
+      "report_claim": "Executed 2026-10-04, macOS darwin, Python 3.13.15, pytest 9.1.1; suite total 203 passed / 3 skipped / 0 failed / 206 total, 44.49s",
+      "module_test_files": "test_desktop_rendering.py + test_phase4_desktop_security.py",
+      "tests": 8,
+      "passed_per_report": 8,
+      "skipped_per_report": 0,
+      "audit_note": "This is a self-authored report read as a document. This audit did NOT run the tests, did not see raw pytest logs, and does not independently corroborate the counts. Classification therefore remains IMPLEMENTED_UNVERIFIED (audit-unverified), with the report recorded as supporting evidence."
+    }
+  },
+  {
+    "id": "homie-installer",
+    "name": "companion.installer",
+    "description": "Installer + first-run (installer.py, first_run.py) \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/installer",
+    "files": [
+      "installer/__init__.py",
+      "installer/first_run.py",
+      "installer/installer.py"
+    ],
+    "file_count": 3,
+    "total_bytes": 9264,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-integrations",
+    "name": "companion.integrations",
+    "description": "Integrations registry (14,081 B). KNOWN_LIMITATIONS (read) F8: calendar/enterprise integrations NOT_IMPLEMENTED \u2014 framework ready, reference integrations complete; FEATURE_TRUTH_MATRIX (read): integrations framework PARTIALLY_IMPLEMENTED (webhook only, expanded this cycle)",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/integrations",
+    "files": [
+      "integrations/__init__.py",
+      "integrations/registry.py"
+    ],
+    "file_count": 2,
+    "total_bytes": 14639,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [
+        "test_integrations.py"
+      ],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": {
+      "source": "ai_companion_platform/release_evidence/TEST_EXECUTION_REPORT.md (read in this audit)",
+      "report_claim": "Executed 2026-10-04, macOS darwin, Python 3.13.15, pytest 9.1.1; suite total 203 passed / 3 skipped / 0 failed / 206 total, 44.49s",
+      "module_test_files": "test_integrations.py",
+      "tests": 11,
+      "passed_per_report": 11,
+      "skipped_per_report": 0,
+      "audit_note": "This is a self-authored report read as a document. This audit did NOT run the tests, did not see raw pytest logs, and does not independently corroborate the counts. Classification therefore remains IMPLEMENTED_UNVERIFIED (audit-unverified), with the report recorded as supporting evidence."
+    }
+  },
+  {
+    "id": "homie-knowledge",
+    "name": "companion.knowledge",
+    "description": "Knowledge ingestor (ingestor.py) \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/knowledge",
+    "files": [
+      "knowledge/__init__.py",
+      "knowledge/ingestor.py"
+    ],
+    "file_count": 2,
+    "total_bytes": 9837,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [
+        "test_knowledge_ingestor.py"
+      ],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": {
+      "source": "ai_companion_platform/release_evidence/TEST_EXECUTION_REPORT.md (read in this audit)",
+      "report_claim": "Executed 2026-10-04, macOS darwin, Python 3.13.15, pytest 9.1.1; suite total 203 passed / 3 skipped / 0 failed / 206 total, 44.49s",
+      "module_test_files": "test_knowledge_ingestor.py",
+      "tests": 16,
+      "passed_per_report": 16,
+      "skipped_per_report": 0,
+      "audit_note": "This is a self-authored report read as a document. This audit did NOT run the tests, did not see raw pytest logs, and does not independently corroborate the counts. Classification therefore remains IMPLEMENTED_UNVERIFIED (audit-unverified), with the report recorded as supporting evidence."
+    }
+  },
+  {
+    "id": "homie-logging",
+    "name": "companion.logging",
+    "description": "Logging setup \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/logging",
+    "files": [
+      "logging/__init__.py",
+      "logging/setup.py"
+    ],
+    "file_count": 2,
+    "total_bytes": 3431,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-memory",
+    "name": "companion.memory",
+    "description": "Memory cluster (10 files incl. semantic.py 15,515 B, long_term.py 10,749 B). KNOWN_LIMITATIONS (read): semantic embeddings use TF-IDF, no neural model by default (F2); memory aging implemented but requires manual trigger (F4). FEATURE_TRUTH_MATRIX (read) records semantic memory as PARTIALLY_IMPLEMENTED (lexical hashing, improved this cycle)",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/memory",
+    "files": [
+      "memory/__init__.py",
+      "memory/conversation.py",
+      "memory/knowledge.py",
+      "memory/long_term.py",
+      "memory/manager.py",
+      "memory/project.py",
+      "memory/recovery.py",
+      "memory/search.py",
+      "memory/semantic.py",
+      "memory/short_term.py"
+    ],
+    "file_count": 10,
+    "total_bytes": 42535,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [
+        "test_memory.py",
+        "test_memory_lifecycle.py",
+        "test_semantic_embeddings.py"
+      ],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": {
+      "source": "ai_companion_platform/release_evidence/TEST_EXECUTION_REPORT.md (read in this audit)",
+      "report_claim": "Executed 2026-10-04, macOS darwin, Python 3.13.15, pytest 9.1.1; suite total 203 passed / 3 skipped / 0 failed / 206 total, 44.49s",
+      "module_test_files": "test_memory.py + test_memory_lifecycle.py + test_semantic_embeddings.py",
+      "tests": 29,
+      "passed_per_report": 29,
+      "skipped_per_report": 0,
+      "audit_note": "This is a self-authored report read as a document. This audit did NOT run the tests, did not see raw pytest logs, and does not independently corroborate the counts. Classification therefore remains IMPLEMENTED_UNVERIFIED (audit-unverified), with the report recorded as supporting evidence."
+    }
+  },
+  {
+    "id": "homie-monitoring",
+    "name": "companion.monitoring",
+    "description": "Health monitoring (health.py) \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/monitoring",
+    "files": [
+      "monitoring/__init__.py",
+      "monitoring/health.py"
+    ],
+    "file_count": 2,
+    "total_bytes": 4669,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-notifications",
+    "name": "companion.notifications",
+    "description": "Notifier (notifier.py) \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/notifications",
+    "files": [
+      "notifications/__init__.py",
+      "notifications/notifier.py"
+    ],
+    "file_count": 2,
+    "total_bytes": 5730,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-personality",
+    "name": "companion.personality",
+    "description": "Personality loader \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/personality",
+    "files": [
+      "personality/__init__.py",
+      "personality/loader.py"
+    ],
+    "file_count": 2,
+    "total_bytes": 1454,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-plugins",
+    "name": "companion.plugins",
+    "description": "Plugins (base + manager). KNOWN_LIMITATIONS (read): plugin permissions advisory only \u2014 Python does not sandbox in-process code (F3, MEDIUM)",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/plugins",
+    "files": [
+      "plugins/__init__.py",
+      "plugins/base.py",
+      "plugins/manager.py"
+    ],
+    "file_count": 3,
+    "total_bytes": 13548,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [
+        "test_plugin_security.py"
+      ],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": {
+      "source": "ai_companion_platform/release_evidence/TEST_EXECUTION_REPORT.md (read in this audit)",
+      "report_claim": "Executed 2026-10-04, macOS darwin, Python 3.13.15, pytest 9.1.1; suite total 203 passed / 3 skipped / 0 failed / 206 total, 44.49s",
+      "module_test_files": "test_plugin_security.py",
+      "tests": 22,
+      "passed_per_report": 22,
+      "skipped_per_report": 0,
+      "audit_note": "This is a self-authored report read as a document. This audit did NOT run the tests, did not see raw pytest logs, and does not independently corroborate the counts. Classification therefore remains IMPLEMENTED_UNVERIFIED (audit-unverified), with the report recorded as supporting evidence."
+    }
+  },
+  {
+    "id": "homie-recovery",
+    "name": "companion.recovery",
+    "description": "Recovery manager \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/recovery",
+    "files": [
+      "recovery/__init__.py",
+      "recovery/manager.py"
+    ],
+    "file_count": 2,
+    "total_bytes": 2245,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-security",
+    "name": "companion.security",
+    "description": "Security cluster (8 files incl. sqlcipher.py 14,171 B, secret_store.py). Dependencies read confirm cryptography, sqlcipher3==0.6.2. README (read) claims AES-256-GCM at rest and optional SQLCipher \u2014 claims recorded, not audit-verified. KNOWN_LIMITATIONS (read): plugin permissions/sandbox advisory only (F3/S1, MEDIUM)",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/security",
+    "files": [
+      "security/__init__.py",
+      "security/encryption.py",
+      "security/identity.py",
+      "security/integrity.py",
+      "security/key_manager.py",
+      "security/secret_store.py",
+      "security/secure_storage.py",
+      "security/sqlcipher.py"
+    ],
+    "file_count": 8,
+    "total_bytes": 35856,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [
+        "test_security.py",
+        "test_secret_store.py",
+        "test_phase4_desktop_security.py",
+        "test_tts_security.py"
+      ],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": {
+      "source": "ai_companion_platform/release_evidence/TEST_EXECUTION_REPORT.md (read in this audit)",
+      "report_claim": "Executed 2026-10-04, macOS darwin, Python 3.13.15, pytest 9.1.1; suite total 203 passed / 3 skipped / 0 failed / 206 total, 44.49s",
+      "module_test_files": "test_security.py + test_secret_store.py + test_tts_security.py (speech-adjacent)",
+      "tests": 56,
+      "passed_per_report": 56,
+      "skipped_per_report": 0,
+      "audit_note": "This is a self-authored report read as a document. This audit did NOT run the tests, did not see raw pytest logs, and does not independently corroborate the counts. Classification therefore remains IMPLEMENTED_UNVERIFIED (audit-unverified), with the report recorded as supporting evidence."
+    }
+  },
+  {
+    "id": "homie-speech",
+    "name": "companion.speech",
+    "description": "STT/TTS: stt.py + tts.py; README (read) states faster-whisper for STT (dependency confirmed in pyproject read) and macOS system 'say' for TTS; hardware voice testing BLOCKED_EXTERNAL per KNOWN_LIMITATIONS (read)",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/speech",
+    "files": [
+      "speech/__init__.py",
+      "speech/stt.py",
+      "speech/tts.py"
+    ],
+    "file_count": 3,
+    "total_bytes": 8311,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [
+        "test_tts_security.py"
+      ],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": {
+      "source": "ai_companion_platform/release_evidence/TEST_EXECUTION_REPORT.md (read in this audit)",
+      "report_claim": "Executed 2026-10-04, macOS darwin, Python 3.13.15, pytest 9.1.1; suite total 203 passed / 3 skipped / 0 failed / 206 total, 44.49s",
+      "module_test_files": "test_tts_security.py",
+      "tests": 44,
+      "passed_per_report": 44,
+      "skipped_per_report": 0,
+      "audit_note": "This is a self-authored report read as a document. This audit did NOT run the tests, did not see raw pytest logs, and does not independently corroborate the counts. Classification therefore remains IMPLEMENTED_UNVERIFIED (audit-unverified), with the report recorded as supporting evidence."
+    }
+  },
+  {
+    "id": "homie-telemetry",
+    "name": "companion.telemetry",
+    "description": "Telemetry collector \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/telemetry",
+    "files": [
+      "telemetry/__init__.py",
+      "telemetry/collector.py"
+    ],
+    "file_count": 2,
+    "total_bytes": 1873,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-updater",
+    "name": "companion.updater",
+    "description": "Updater (updater.py). KNOWN_LIMITATIONS (read) F9: automatic update mechanism NOT_IMPLEMENTED \u2014 version architecture defined, delivery mechanism TBD",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/updater",
+    "files": [
+      "updater/__init__.py",
+      "updater/updater.py"
+    ],
+    "file_count": 2,
+    "total_bytes": 3904,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-usb",
+    "name": "companion.usb",
+    "description": "USB portability: detector, monitor, provisioner, session_recovery, sync, validator \u2014 filename-derived",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/usb",
+    "files": [
+      "usb/__init__.py",
+      "usb/detector.py",
+      "usb/monitor.py",
+      "usb/provisioner.py",
+      "usb/session_recovery.py",
+      "usb/sync.py",
+      "usb/validator.py"
+    ],
+    "file_count": 7,
+    "total_bytes": 13545,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [
+        "test_usb.py",
+        "test_phase5_portability.py"
+      ],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": {
+      "source": "ai_companion_platform/release_evidence/TEST_EXECUTION_REPORT.md (read in this audit)",
+      "report_claim": "Executed 2026-10-04, macOS darwin, Python 3.13.15, pytest 9.1.1; suite total 203 passed / 3 skipped / 0 failed / 206 total, 44.49s",
+      "module_test_files": "test_usb.py + test_phase5_portability.py",
+      "tests": 7,
+      "passed_per_report": 7,
+      "skipped_per_report": 0,
+      "audit_note": "This is a self-authored report read as a document. This audit did NOT run the tests, did not see raw pytest logs, and does not independently corroborate the counts. Classification therefore remains IMPLEMENTED_UNVERIFIED (audit-unverified), with the report recorded as supporting evidence."
+    }
+  },
+  {
+    "id": "homie-voice",
+    "name": "companion.voice",
+    "description": "Voice pipeline (pipeline.py, recorder, vad, wakeword). KNOWN_LIMITATIONS (read): wake word is audio energy-gate only (F1, MEDIUM) \u2014 not a trained wake-word model; FEATURE_TRUTH_MATRIX (read) records wake word as text-only/stub improved to audio-level",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/voice",
+    "files": [
+      "voice/__init__.py",
+      "voice/pipeline.py",
+      "voice/recorder.py",
+      "voice/vad.py",
+      "voice/wakeword.py"
+    ],
+    "file_count": 5,
+    "total_bytes": 21500,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [
+        "test_voice_pipeline.py"
+      ],
+      "note": "Test files exist under ai_companion_platform/testing/tests/ per inventory listing; their contents/results were NOT read and no tests were run in this audit (code execution prohibited by scope). release_evidence/ contains 27 inventoried report files (incl. TEST_EXECUTION_REPORT.md, FEATURE_TRUTH_MATRIX.md) whose contents were not successfully read during this audit due to Bridge failures \u2014 see module_map.md."
+    },
+    "limitations": "Module content/docstrings not read during this audit: Bridge /files/read calls timed out or returned 502/530 on 2026-11-25. Description is filename-derived only. Operational status unproven.",
+    "reported_test_evidence_read": {
+      "source": "ai_companion_platform/release_evidence/TEST_EXECUTION_REPORT.md (read in this audit)",
+      "report_claim": "Executed 2026-10-04, macOS darwin, Python 3.13.15, pytest 9.1.1; suite total 203 passed / 3 skipped / 0 failed / 206 total, 44.49s",
+      "module_test_files": "test_voice_pipeline.py",
+      "tests": 24,
+      "passed_per_report": 24,
+      "skipped_per_report": 0,
+      "audit_note": "This is a self-authored report read as a document. This audit did NOT run the tests, did not see raw pytest logs, and does not independently corroborate the counts. Classification therefore remains IMPLEMENTED_UNVERIFIED (audit-unverified), with the report recorded as supporting evidence."
+    }
+  },
+  {
+    "id": "homie-platform-offline-models",
+    "name": "Offline GGUF models on disk",
+    "description": "Two GGUF files inventoried in models/offline/: qwen2.5-0.5b-instruct-q4_k_m.gguf (491,400,032 bytes) and unsloth.Q4_K_M.gguf (2,019,374,272 bytes), plus registry.json/active_model.json \u2014 file presence only, inference not run",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/offline",
+    "files": [],
+    "file_count": 0,
+    "total_bytes": 0,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Presence/listing evidence only."
+    },
+    "limitations": "Not run, launched, or executed in this audit (scope prohibition).",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-platform-speech-model",
+    "name": "Whisper speech model on disk",
+    "description": "faster-whisper-tiny.en model.bin (75,537,502 bytes) + tokenizer/vocab/config inventoried in models/speech/ \u2014 file presence only, not run",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/speech",
+    "files": [],
+    "file_count": 0,
+    "total_bytes": 0,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Presence/listing evidence only."
+    },
+    "limitations": "Not run, launched, or executed in this audit (scope prohibition).",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-platform-databases",
+    "name": "SQLite databases",
+    "description": "8 .db files inventoried in ai_companion_platform/database/ (memory.db 45,056; users, conversations, knowledge, projects, settings, backups, telemetry) \u2014 contents not inspected",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/database",
+    "files": [],
+    "file_count": 0,
+    "total_bytes": 0,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Presence/listing evidence only."
+    },
+    "limitations": "Not run, launched, or executed in this audit (scope prohibition).",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-platform-desktop-packaging",
+    "name": "PyInstaller desktop packaging",
+    "description": "deployment/ contains THE_HOMIE.spec, build.py, create_dmg.sh, sign_app.sh, notarize_app.sh, BUILD_RECORD.json, RELEASE_MANIFEST.json, and a built deployment/build/THE_HOMIE executable (13,722,208 bytes); deployment/dist/ noted but excluded from detail per scope \u2014 packaging artifacts present, app not launched in this audit",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment",
+    "files": [],
+    "file_count": 0,
+    "total_bytes": 0,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Presence/listing evidence only."
+    },
+    "limitations": "Not run, launched, or executed in this audit (scope prohibition).",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-character-assets",
+    "name": "Flagship character reference assets",
+    "description": "Top-level reference images (2 PNG portraits 2,600,766 / 1,621,706 bytes, 2d_scene.png 1,382,759, WEBP, IMG_2666/2675.jpg) + 2 MP4s + copies under ai_companion_platform/assets/avatar/; 2d_scene.png is a Live2D model reference sheet (turnarounds, expressions, visemes, PSD breakdown, Live2D rig parameters) \u2014 NOT a 3D mesh",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie",
+    "files": [],
+    "file_count": 0,
+    "total_bytes": 0,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Presence/listing evidence only."
+    },
+    "limitations": "Not run, launched, or executed in this audit (scope prohibition).",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-top-level-bootstraps",
+    "name": "Top-level single-file bootstrap builds (NOT read in detail)",
+    "description": "bootstrap.py (181,080 bytes), bootstrap_homie.py (80,658), Python_homie.py (122,343) at Big-Homie root; purpose filename/doc-derived only, contents not summarised per scope (instruction-file risk); not executed",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie",
+    "files": [],
+    "file_count": 0,
+    "total_bytes": 0,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Presence/listing evidence only."
+    },
+    "limitations": "Not run, launched, or executed in this audit (scope prohibition).",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-docs",
+    "name": "Documentation set",
+    "description": "13+ docs inventoried in ai_companion_platform/docs/ (USER_GUIDE, INSTALL, SECURITY, PRIVACY, RECOVERY, TROUBLESHOOTING, USB_GUIDE, MODEL_GUIDE, PLUGIN_DEVELOPMENT, BUILD_FROM_SOURCE, RELEASE_NOTES_1.0.0, RELEASE_PROCESS + api/ and engineering/ subdirs) \u2014 listing inventoried; sample read attempted, see reads/",
+    "implementation_location": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs",
+    "files": [],
+    "file_count": 0,
+    "total_bytes": 0,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Presence/listing evidence only."
+    },
+    "limitations": "Not run, launched, or executed in this audit (scope prohibition).",
+    "reported_test_evidence_read": null
+  },
+  {
+    "id": "homie-character-2d-rig-prior",
+    "name": "Prior 2D character build (outside Big-Homie, from memory/record)",
+    "description": "v1.0.2 delivered 2026-10-19 per owner record: 24-part rig.json, 15 expressions, 12 visemes, 27/27 pytest claimed in that record \u2014 NOT re-verified in this audit and not located inside Big-Homie inventory",
+    "implementation_location": "~/workspace/the-homie-character (per prior record, not audited here)",
+    "files": [],
+    "file_count": 0,
+    "total_bytes": 0,
+    "verification_status": "IMPLEMENTED_UNVERIFIED",
+    "test_evidence": {
+      "test_files_inventoried_not_run": [],
+      "note": "Presence/listing evidence only."
+    },
+    "limitations": "Not run, launched, or executed in this audit (scope prohibition).",
+    "reported_test_evidence_read": null
+  }
+]

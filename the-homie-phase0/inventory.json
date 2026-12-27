@@ -1,0 +1,2682 @@
+{
+  "root": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie",
+  "provenance": "Derived from a Bridge /files/list walk performed earlier the same day (2026-11-24, /tmp/walk_out.txt, 1146 lines, generated via bridge_api.py) because a fresh walk on 2026-11-25 failed: GET /health returned 502, then 530/error 1033, then read timeouts (Bridge server / cloudflared on the Mac intermittently down). No entries were invented; areas the earlier walk did not reach are listed under coverage_gaps.",
+  "exclusions_applied": [
+    ".venv, __pycache__, .pytest_cache (skip-name dirs, counted not listed)",
+    "ai_companion_platform/deployment/dist/ subtree (dir entry kept, contents counted not listed)",
+    "ai_companion_platform/backup/ subtree beyond top level (top-level entries kept, contents counted not listed)"
+  ],
+  "excluded_entry_counts": {
+    "skip-name dirs (.venv/__pycache__/.pytest_cache)": 65,
+    "ai_companion_platform/backup/ subtree (noted only)": 372,
+    "ai_companion_platform/deployment/dist/ subtree (noted only)": 188
+  },
+  "walk_failures_in_source": [
+    "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/dist/THE HOMIE/_internal/numpy The read operation timed out",
+    "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/dist/THE HOMIE/_internal/numpy-2.5.3.dist-info The read operation timed out"
+  ],
+  "coverage_gaps": {
+    "dirs_with_no_children_in_inventory": [
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/ai",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/analytics",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/build",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/cache",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/conversation_db",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/core",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/installer",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/integrations",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logging",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/memory",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/monitoring",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/notifications",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/plugins",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/profiles",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/recovery",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/security",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/sessions",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/speech",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/telemetry",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/temp",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/vector_db",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/voice",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/workspace",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/audio",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/icons",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/archives",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/auto",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/corrupt",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/db_snapshots",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/model_qualification_baseline_20260927",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/phase3_baseline_20260927",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/phase4_baseline_20260927",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/phase5_baseline_20260928_001142",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/source_baseline_20260927_172306",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/dist",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/api",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/knowledge/documents",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/cloud",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/personality/profiles",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/updater/incoming",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/config",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/databases",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/logs",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/memory",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/models",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/personality",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/recovery",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/updates",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/backups",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/config",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/identity",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/keys",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/logs",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/memory",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/models",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/recovery",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/sessions",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/updates",
+      "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/speech/faster-whisper-tiny.en/.cache/huggingface"
+    ],
+    "note": "A dir here is either genuinely empty (most size-64/96 platform-root placeholder folders) or its contents were not reached before the source walk was stopped during deployment/dist. Treat as NOT inventoried in detail."
+  },
+  "count_entries": 519,
+  "count_files": 383,
+  "count_dirs": 136,
+  "entries": [
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/.DS_Store",
+      "dir": false,
+      "size": 10244
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/2D6BA92F-8BBA-4ED3-A87B-49BB3218344D.PNG",
+      "dir": false,
+      "size": 2600766
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/2d_scene.png",
+      "dir": false,
+      "size": 1382759
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/3E4111F2-52D8-4F0F-A6D2-3649245048FC.PNG",
+      "dir": false,
+      "size": 1621706
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/818365627_2331060457638373_125192760884391820_n.WEBP",
+      "dir": false,
+      "size": 269261
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/AQN14HQANB4bta7qIVDfj9RKIiDH7qqPYbRdR68keQtTg21UyMvWCgvYOASWAOM2E8yoton0yB90Ik8u_JrNVVgsATw34mCnM6yycoI.MP4",
+      "dir": false,
+      "size": 2389933
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/Big Homie.zip",
+      "dir": false,
+      "size": 8398474
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/Bootstrap-prompt.md",
+      "dir": false,
+      "size": 7455
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/CHARACTER_ENGINEERING.md",
+      "dir": false,
+      "size": 23130
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/Execute-run-verify.md",
+      "dir": false,
+      "size": 6895
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/IMG_2666.jpg",
+      "dir": false,
+      "size": 113308
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/IMG_2675.jpg",
+      "dir": false,
+      "size": 257985
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/Portable Lifelong AI Companion.md",
+      "dir": false,
+      "size": 37239
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/Pyscrtipt-prompt.md",
+      "dir": false,
+      "size": 7559
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/Python_homie.py",
+      "dir": false,
+      "size": 122343
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/Setup-homie.md",
+      "dir": false,
+      "size": 1882
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/The_Homie.md",
+      "dir": false,
+      "size": 8682
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/_users_a68dc63b-e871-445d-8c70-b01c50d89031_generated_f773e88a-987b-4b28-bb8b-b47748e2a298_generated_video.MP4",
+      "dir": false,
+      "size": 997214
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform",
+      "dir": true,
+      "size": 2080
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/bootstrap.py",
+      "dir": false,
+      "size": 181080
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/bootstrap_homie.py",
+      "dir": false,
+      "size": 80658
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/companion",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/homie-charater.txt",
+      "dir": false,
+      "size": 23130
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/.DS_Store",
+      "dir": false,
+      "size": 26628
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/.factory",
+      "dir": true,
+      "size": 128
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/.github",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/.gitignore",
+      "dir": false,
+      "size": 674
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/LICENSE",
+      "dir": false,
+      "size": 593
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/README.md",
+      "dir": false,
+      "size": 4234
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/SBOM.cdx.json",
+      "dir": false,
+      "size": 105720
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/THE_HOMIE_Complete_User_Guide.pdf",
+      "dir": false,
+      "size": 34860
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/THE_HOMIE_Project_Overview.pdf",
+      "dir": false,
+      "size": 21571
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/THIRD_PARTY_NOTICES.txt",
+      "dir": false,
+      "size": 5727
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/ai",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/analytics",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets",
+      "dir": true,
+      "size": 192
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/avatar",
+      "dir": true,
+      "size": 256
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup",
+      "dir": true,
+      "size": 384
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/build",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/cache",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/config",
+      "dir": true,
+      "size": 320
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/conversation_db",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/core",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/database",
+      "dir": true,
+      "size": 320
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment",
+      "dir": true,
+      "size": 864
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs",
+      "dir": true,
+      "size": 576
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/homie-n-pieces.png",
+      "dir": false,
+      "size": 2750322
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/install.bat",
+      "dir": false,
+      "size": 861
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/install.sh",
+      "dir": false,
+      "size": 805
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/installer",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/integrations",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/knowledge",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logging",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logs",
+      "dir": true,
+      "size": 256
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/main.py",
+      "dir": false,
+      "size": 743
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/memory",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models",
+      "dir": true,
+      "size": 192
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/monitoring",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/notifications",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/personality",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/plugins",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/profiles",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/pyproject.toml",
+      "dir": false,
+      "size": 889
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/recovery",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence",
+      "dir": true,
+      "size": 928
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/requirements-optional.txt",
+      "dir": false,
+      "size": 648
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/requirements.txt",
+      "dir": false,
+      "size": 700
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/run.bat",
+      "dir": false,
+      "size": 638
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/run.sh",
+      "dir": false,
+      "size": 589
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/security",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/sessions",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/settings",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/speech",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/telemetry",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/temp",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing",
+      "dir": true,
+      "size": 192
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/updater",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb",
+      "dir": true,
+      "size": 128
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data",
+      "dir": true,
+      "size": 544
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/vector_db",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/voice",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/work_phase5_hashes.txt",
+      "dir": false,
+      "size": 2621
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/workspace",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/companion/IMG_2.png",
+      "dir": false,
+      "size": 257985
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/.factory/factory.json",
+      "dir": false,
+      "size": 323
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/.factory/manifest.json",
+      "dir": false,
+      "size": 22894
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/.github/workflows",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/.DS_Store",
+      "dir": false,
+      "size": 6148
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/audio",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar",
+      "dir": true,
+      "size": 544
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/icons",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/avatar/.DS_Store",
+      "dir": false,
+      "size": 6148
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/avatar/2d_scene.png",
+      "dir": false,
+      "size": 1382759
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/avatar/Archive.zip",
+      "dir": false,
+      "size": 7821723
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/avatar/HEAD_Shot.png",
+      "dir": false,
+      "size": 155384
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/avatar/IMG_2.jpg",
+      "dir": false,
+      "size": 257985
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/avatar/homie-n-pieces.png",
+      "dir": false,
+      "size": 2750322
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/.phase5_current_baseline",
+      "dir": false,
+      "size": 39
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/archives",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/auto",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/corrupt",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/db_snapshots",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/model_qualification_baseline_20260927",
+      "dir": true,
+      "size": 256
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/phase3_baseline_20260927",
+      "dir": true,
+      "size": 128
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/phase4_baseline_20260927",
+      "dir": true,
+      "size": 128
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/phase5_baseline_20260928_001142",
+      "dir": true,
+      "size": 128
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/backup/source_baseline_20260927_172306",
+      "dir": true,
+      "size": 160
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/config/ai.json",
+      "dir": false,
+      "size": 915
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/config/avatar.json",
+      "dir": false,
+      "size": 439
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/config/backup.json",
+      "dir": false,
+      "size": 324
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/config/monitoring.json",
+      "dir": false,
+      "size": 311
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/config/plugins.json",
+      "dir": false,
+      "size": 364
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/config/security.json",
+      "dir": false,
+      "size": 380
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/config/settings.json",
+      "dir": false,
+      "size": 662
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/config/voice.json",
+      "dir": false,
+      "size": 510
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/database/backups.db",
+      "dir": false,
+      "size": 20480
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/database/conversations.db",
+      "dir": false,
+      "size": 28672
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/database/knowledge.db",
+      "dir": false,
+      "size": 28672
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/database/memory.db",
+      "dir": false,
+      "size": 45056
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/database/projects.db",
+      "dir": false,
+      "size": 32768
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/database/settings.db",
+      "dir": false,
+      "size": 32768
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/database/telemetry.db",
+      "dir": false,
+      "size": 24576
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/database/users.db",
+      "dir": false,
+      "size": 28672
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/.DS_Store",
+      "dir": false,
+      "size": 6148
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/APPLE_SIGNING_STATUS.txt",
+      "dir": false,
+      "size": 30
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/BUILD_RECORD.json",
+      "dir": false,
+      "size": 2623
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/COMPANION_MODE_INFERENCE_REPORT.json",
+      "dir": false,
+      "size": 1208
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/COMPANION_MODE_SQLCIPHER_REPORT.json",
+      "dir": false,
+      "size": 474
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/DMG_INSTALLED_INFERENCE_REPORT.json",
+      "dir": false,
+      "size": 1209
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/DMG_INSTALLED_SQLCIPHER_REPORT.json",
+      "dir": false,
+      "size": 474
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/EXTENDED_RELIABILITY_REPORT.json",
+      "dir": false,
+      "size": 205
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/PACKAGED_INFERENCE_REPORT.json",
+      "dir": false,
+      "size": 1211
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/PACKAGED_SQLCIPHER_REPORT.json",
+      "dir": false,
+      "size": 474
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/PHASE5_COMMAND_LOG.txt",
+      "dir": false,
+      "size": 2090
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/RELEASE_MANIFEST.json",
+      "dir": false,
+      "size": 960
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/SHA256SUMS.txt",
+      "dir": false,
+      "size": 307
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/THE_HOMIE.spec",
+      "dir": false,
+      "size": 1284
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build.py",
+      "dir": false,
+      "size": 1426
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/create_dmg.sh",
+      "dir": false,
+      "size": 804
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/desktop_main.py",
+      "dir": false,
+      "size": 6704
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/dist",
+      "dir": true,
+      "size": 192
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/entitlements.plist",
+      "dir": false,
+      "size": 244
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/notarize_app.sh",
+      "dir": false,
+      "size": 426
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/owner_production_acceptance.sh",
+      "dir": false,
+      "size": 962
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/phase5_reliability.py",
+      "dir": false,
+      "size": 3519
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/sign_app.sh",
+      "dir": false,
+      "size": 851
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/.DS_Store",
+      "dir": false,
+      "size": 6148
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/BUILD_FROM_SOURCE.md",
+      "dir": false,
+      "size": 3079
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/INSTALL.md",
+      "dir": false,
+      "size": 3356
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/MODEL_GUIDE.md",
+      "dir": false,
+      "size": 3614
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/PLUGIN_DEVELOPMENT.md",
+      "dir": false,
+      "size": 3590
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/PRIVACY.md",
+      "dir": false,
+      "size": 3183
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/RECOVERY.md",
+      "dir": false,
+      "size": 3928
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/RELEASE_NOTES_1.0.0.md",
+      "dir": false,
+      "size": 5641
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/RELEASE_PROCESS.md",
+      "dir": false,
+      "size": 4133
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/SECURITY.md",
+      "dir": false,
+      "size": 5462
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/TROUBLESHOOTING.md",
+      "dir": false,
+      "size": 3401
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/USB_GUIDE.md",
+      "dir": false,
+      "size": 3348
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/USER_GUIDE.md",
+      "dir": false,
+      "size": 6248
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/api",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering",
+      "dir": true,
+      "size": 1344
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/generate_docs.py",
+      "dir": false,
+      "size": 1671
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/knowledge/documents",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logs/.DS_Store",
+      "dir": false,
+      "size": 6148
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logs/audit_logs",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logs/crash_logs",
+      "dir": true,
+      "size": 128
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logs/installation_logs",
+      "dir": true,
+      "size": 128
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logs/repair_logs",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logs/system_logs",
+      "dir": true,
+      "size": 160
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/.DS_Store",
+      "dir": false,
+      "size": 8196
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/cloud",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/offline",
+      "dir": true,
+      "size": 192
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/speech",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/personality/profiles",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/BACKUP_RESTORE_E2E.json",
+      "dir": false,
+      "size": 1176
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/BACKUP_RESTORE_REPORT.md",
+      "dir": false,
+      "size": 2119
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/CHECKSUM_VERIFICATION.json",
+      "dir": false,
+      "size": 863
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/DATABASE_QUALIFICATION.md",
+      "dir": false,
+      "size": 3700
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/DEPENDENCY_AUDIT.md",
+      "dir": false,
+      "size": 3436
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/EXTERNAL_DEPENDENCIES.md",
+      "dir": false,
+      "size": 2095
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/FEATURE_TRUTH_MATRIX.md",
+      "dir": false,
+      "size": 7616
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/FINAL_PRODUCTION_QUALIFICATION.md",
+      "dir": false,
+      "size": 4736
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/GA_RELEASE_SEAL.md",
+      "dir": false,
+      "size": 1850
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/HARDWARE_QUALIFICATION.json",
+      "dir": false,
+      "size": 1142
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/HARDWARE_QUALIFICATION.md",
+      "dir": false,
+      "size": 1161
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/INTEGRATION_REPORT.md",
+      "dir": false,
+      "size": 2200
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/KNOWN_LIMITATIONS.md",
+      "dir": false,
+      "size": 3484
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/MEMORY_QUALIFICATION.md",
+      "dir": false,
+      "size": 3605
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/PACKAGED_E2E_REPORT.json",
+      "dir": false,
+      "size": 1767
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/PACKAGING_REPORT.md",
+      "dir": false,
+      "size": 3499
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/PERFORMANCE_REPORT.md",
+      "dir": false,
+      "size": 2251
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/PRIVACY_NETWORK_REPORT.json",
+      "dir": false,
+      "size": 566
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/PRIVACY_NETWORK_REPORT.md",
+      "dir": false,
+      "size": 2498
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/PRODUCTION_RELEASE_MANIFEST.json",
+      "dir": false,
+      "size": 6891
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/RELEASE_ARTIFACTS.md",
+      "dir": false,
+      "size": 1996
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/REPOSITORY_BASELINE.md",
+      "dir": false,
+      "size": 14741
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/SECURITY_ASSESSMENT.md",
+      "dir": false,
+      "size": 5236
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/SYSTEM_ARCHITECTURE.md",
+      "dir": false,
+      "size": 7303
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/TEST_EXECUTION_REPORT.md",
+      "dir": false,
+      "size": 3733
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/USB_QUALIFICATION.md",
+      "dir": false,
+      "size": 3018
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/release_evidence/VOICE_QUALIFICATION.md",
+      "dir": false,
+      "size": 2902
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/settings/sqlcipher.json",
+      "dir": false,
+      "size": 3832
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion",
+      "dir": true,
+      "size": 1024
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/.DS_Store",
+      "dir": false,
+      "size": 6148
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/conftest.py",
+      "dir": false,
+      "size": 627
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests",
+      "dir": true,
+      "size": 768
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/updater/incoming",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/.DS_Store",
+      "dir": false,
+      "size": 6148
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION",
+      "dir": true,
+      "size": 512
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/.DS_Store",
+      "dir": false,
+      "size": 10244
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/.homie-writer-lock.json",
+      "dir": false,
+      "size": 79
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/backups",
+      "dir": true,
+      "size": 128
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/config",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/databases",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/identity",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/keys",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/logs",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/memory",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/models",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/personality",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/recovery",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/sessions",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/settings",
+      "dir": true,
+      "size": 128
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/updates",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/.github/workflows/ci.yml",
+      "dir": false,
+      "size": 7913
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/.DS_Store",
+      "dir": false,
+      "size": 6148
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/._2D6BA92F-8BBA-4ED3-A87B-49BB3218344D.PNG",
+      "dir": false,
+      "size": 214
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/._3E4111F2-52D8-4F0F-A6D2-3649245048FC.PNG",
+      "dir": false,
+      "size": 214
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/._818353626_3123846174475264_6786171812647867271_n.WEBP",
+      "dir": false,
+      "size": 214
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/._AQN14HQANB4bta7qIVDfj9RKIiDH7qqPYbRdR68keQtTg21UyMvWCgvYOASWAOM2E8yoton0yB90Ik8u_JrNVVgsATw34mCnM6yycoI.MP4",
+      "dir": false,
+      "size": 214
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/.__users_a68dc63b-e871-445d-8c70-b01c50d89031_generated_f773e88a-987b-4b28-bb8b-b47748e2a298_generated_video.MP4",
+      "dir": false,
+      "size": 214
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/2D6BA92F-8BBA-4ED3-A87B-49BB3218344D.PNG",
+      "dir": false,
+      "size": 2600766
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/3E4111F2-52D8-4F0F-A6D2-3649245048FC.PNG",
+      "dir": false,
+      "size": 1621706
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/818353626_3123846174475264_6786171812647867271_n.WEBP",
+      "dir": false,
+      "size": 317757
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/AQN14HQANB4bta7qIVDfj9RKIiDH7qqPYbRdR68keQtTg21UyMvWCgvYOASWAOM2E8yoton0yB90Ik8u_JrNVVgsATw34mCnM6yycoI.MP4",
+      "dir": false,
+      "size": 2389933
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/Archive.zip",
+      "dir": false,
+      "size": 7817272
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/IMG_2.jpg",
+      "dir": false,
+      "size": 257985
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/_users_a68dc63b-e871-445d-8c70-b01c50d89031_generated_f773e88a-987b-4b28-bb8b-b47748e2a298_generated_video.MP4",
+      "dir": false,
+      "size": 997214
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/originals",
+      "dir": true,
+      "size": 160
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/registry.json",
+      "dir": false,
+      "size": 2760
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE",
+      "dir": true,
+      "size": 480
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/AVATAR_INTEGRATION.md",
+      "dir": false,
+      "size": 704
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/CODE_SIGNING.md",
+      "dir": false,
+      "size": 581
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/COMPANION_MODE.md",
+      "dir": false,
+      "size": 1615
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/DEPENDENCY_LICENSE_AUDIT.md",
+      "dir": false,
+      "size": 1001
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/DESKTOP_APPLICATION.md",
+      "dir": false,
+      "size": 622
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/DISASTER_RECOVERY.md",
+      "dir": false,
+      "size": 1485
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/ENCRYPTION_ASSESSMENT.md",
+      "dir": false,
+      "size": 1507
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/HARDWARE_ACCEPTANCE.md",
+      "dir": false,
+      "size": 630
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/HARDWARE_PROFILE.md",
+      "dir": false,
+      "size": 741
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/INFERENCE_SUPERVISOR.md",
+      "dir": false,
+      "size": 1223
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/INSTALLATION.md",
+      "dir": false,
+      "size": 862
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/KNOWN_LIMITATIONS.md",
+      "dir": false,
+      "size": 676
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/MACOS_PACKAGING.md",
+      "dir": false,
+      "size": 732
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/MEMORY_GOVERNANCE.md",
+      "dir": false,
+      "size": 1290
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/MODEL_QUALIFICATION_BASELINE.md",
+      "dir": false,
+      "size": 1207
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/MODEL_QUALIFICATION_REPORT.md",
+      "dir": false,
+      "size": 1492
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/MODEL_REGISTRY.md",
+      "dir": false,
+      "size": 944
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/NOTARIZATION.md",
+      "dir": false,
+      "size": 426
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/OFFLINE_INFERENCE_BENCHMARKS.md",
+      "dir": false,
+      "size": 1296
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/OFFLINE_MEMORY_IMPLEMENTATION.md",
+      "dir": false,
+      "size": 2708
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/PHASE3_IMPLEMENTATION_REPORT.md",
+      "dir": false,
+      "size": 1459
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/PHASE3_RELEASE_MANIFEST.json",
+      "dir": false,
+      "size": 896
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/PHASE3_TEST_RESULTS.md",
+      "dir": false,
+      "size": 1297
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/PHASE4_BASELINE.md",
+      "dir": false,
+      "size": 784
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/PHASE4_IMPLEMENTATION_MATRIX.md",
+      "dir": false,
+      "size": 1458
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/PHASE4_IMPLEMENTATION_REPORT.md",
+      "dir": false,
+      "size": 1090
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/PHASE4_PERFORMANCE.md",
+      "dir": false,
+      "size": 922
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/PHASE4_RELEASE_MANIFEST.json",
+      "dir": false,
+      "size": 965
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/PHASE4_TEST_RESULTS.md",
+      "dir": false,
+      "size": 1517
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/PHASE5_BASELINE.md",
+      "dir": false,
+      "size": 1250
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/PORTABLE_MODE.md",
+      "dir": false,
+      "size": 647
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/PORTABLE_STORAGE_INTEGRATION.md",
+      "dir": false,
+      "size": 690
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/SELF_CONTAINED_PACKAGING.md",
+      "dir": false,
+      "size": 934
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/SQLCIPHER_MIGRATION_REPORT.md",
+      "dir": false,
+      "size": 1561
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/SQLCIPHER_PRODUCTION_CUTOVER.md",
+      "dir": false,
+      "size": 1278
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/SQLCIPHER_RUNTIME_QUALIFICATION.md",
+      "dir": false,
+      "size": 1150
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/USER_GUIDE.md",
+      "dir": false,
+      "size": 605
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/VOICE_PIPELINE.md",
+      "dir": false,
+      "size": 682
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/model_qualification_report.json",
+      "dir": false,
+      "size": 926
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/docs/engineering/offline_memory_report.json",
+      "dir": false,
+      "size": 1203
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logs/audit_logs/audit.log",
+      "dir": false,
+      "size": 19643
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logs/crash_logs/crash_20260927_221247.log",
+      "dir": false,
+      "size": 770
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logs/crash_logs/crash_20260928_001841.log",
+      "dir": false,
+      "size": 994
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logs/installation_logs/bootstrap.log",
+      "dir": false,
+      "size": 11644
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logs/installation_logs/install.log",
+      "dir": false,
+      "size": 0
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logs/repair_logs/repair.log",
+      "dir": false,
+      "size": 0
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logs/system_logs/bootstrap_system.log",
+      "dir": false,
+      "size": 11644
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logs/system_logs/system.log",
+      "dir": false,
+      "size": 4399
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/logs/system_logs/verify_20260921_141159.json",
+      "dir": false,
+      "size": 213
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/offline/active_model.json",
+      "dir": false,
+      "size": 47
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/offline/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+      "dir": false,
+      "size": 491400032
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/offline/registry.json",
+      "dir": false,
+      "size": 6480
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/offline/unsloth.Q4_K_M.gguf",
+      "dir": false,
+      "size": 2019374272
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/speech/faster-whisper-tiny.en",
+      "dir": true,
+      "size": 224
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/__init__.py",
+      "dir": false,
+      "size": 916
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/__main__.py",
+      "dir": false,
+      "size": 614
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/acceptance",
+      "dir": true,
+      "size": 192
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/ai",
+      "dir": true,
+      "size": 576
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/analytics",
+      "dir": true,
+      "size": 160
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/avatar",
+      "dir": true,
+      "size": 352
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/backup",
+      "dir": true,
+      "size": 160
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/config",
+      "dir": true,
+      "size": 192
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/conversation",
+      "dir": true,
+      "size": 160
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/core",
+      "dir": true,
+      "size": 320
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/database",
+      "dir": true,
+      "size": 192
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/deployment",
+      "dir": true,
+      "size": 160
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/desktop",
+      "dir": true,
+      "size": 192
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/installer",
+      "dir": true,
+      "size": 192
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/integrations",
+      "dir": true,
+      "size": 160
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/knowledge",
+      "dir": true,
+      "size": 160
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/logging",
+      "dir": true,
+      "size": 160
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/memory",
+      "dir": true,
+      "size": 416
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/monitoring",
+      "dir": true,
+      "size": 160
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/notifications",
+      "dir": true,
+      "size": 160
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/personality",
+      "dir": true,
+      "size": 160
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/plugins",
+      "dir": true,
+      "size": 192
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/recovery",
+      "dir": true,
+      "size": 160
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/security",
+      "dir": true,
+      "size": 352
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/speech",
+      "dir": true,
+      "size": 192
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/telemetry",
+      "dir": true,
+      "size": 160
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/updater",
+      "dir": true,
+      "size": 160
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/usb",
+      "dir": true,
+      "size": 320
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/voice",
+      "dir": true,
+      "size": 256
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_avatar_ai.py",
+      "dir": false,
+      "size": 4244
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_database.py",
+      "dir": false,
+      "size": 1199
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_desktop_rendering.py",
+      "dir": false,
+      "size": 917
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_inference_supervisor.py",
+      "dir": false,
+      "size": 2834
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_integrations.py",
+      "dir": false,
+      "size": 6590
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_knowledge_ingestor.py",
+      "dir": false,
+      "size": 6207
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_memory.py",
+      "dir": false,
+      "size": 3360
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_memory_lifecycle.py",
+      "dir": false,
+      "size": 5672
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_model_qualification.py",
+      "dir": false,
+      "size": 2360
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_offline_integration.py",
+      "dir": false,
+      "size": 2784
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_phase3_real_e2e.py",
+      "dir": false,
+      "size": 3717
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_phase4_desktop_security.py",
+      "dir": false,
+      "size": 2941
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_phase5_portability.py",
+      "dir": false,
+      "size": 2186
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_plugin_security.py",
+      "dir": false,
+      "size": 12568
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_reliability.py",
+      "dir": false,
+      "size": 1699
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_secret_store.py",
+      "dir": false,
+      "size": 4687
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_security.py",
+      "dir": false,
+      "size": 2183
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_semantic_embeddings.py",
+      "dir": false,
+      "size": 6758
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_tts_security.py",
+      "dir": false,
+      "size": 13406
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_usb.py",
+      "dir": false,
+      "size": 1955
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/testing/tests/test_voice_pipeline.py",
+      "dir": false,
+      "size": 10359
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/.companion_usb.json",
+      "dir": false,
+      "size": 447
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/backups",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/config",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/databases",
+      "dir": true,
+      "size": 320
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/identity",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/keys",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/logs",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/memory",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/models",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/personality",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/recovery",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/sessions",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/settings",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/updates",
+      "dir": true,
+      "size": 64
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/backups/.DS_Store",
+      "dir": false,
+      "size": 6148
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/backups/pre_sqlcipher_20260928_053737",
+      "dir": true,
+      "size": 320
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/identity/identity.json",
+      "dir": false,
+      "size": 490
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/keys/keystore.json",
+      "dir": false,
+      "size": 603
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/sessions/current_session.json",
+      "dir": false,
+      "size": 141
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/settings/desktop_session.json",
+      "dir": false,
+      "size": 202
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/settings/hardware_acceptance.json",
+      "dir": false,
+      "size": 438
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/originals/.DS_Store",
+      "dir": false,
+      "size": 6148
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/originals/Archive.zip",
+      "dir": false,
+      "size": 7821723
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/assets/avatar/originals/IMG_2.jpg",
+      "dir": false,
+      "size": 257985
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE/Analysis-00.toc",
+      "dir": false,
+      "size": 455669
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE/BUNDLE-00.toc",
+      "dir": false,
+      "size": 103401
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE/COLLECT-00.toc",
+      "dir": false,
+      "size": 103401
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE/EXE-00.toc",
+      "dir": false,
+      "size": 3329
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE/PKG-00.toc",
+      "dir": false,
+      "size": 3076
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE/PYZ-00.pyz",
+      "dir": false,
+      "size": 13499054
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE/PYZ-00.toc",
+      "dir": false,
+      "size": 314999
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE/THE HOMIE",
+      "dir": false,
+      "size": 13722208
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE/THE HOMIE.pkg",
+      "dir": false,
+      "size": 13531067
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE/base_library.zip",
+      "dir": false,
+      "size": 1409168
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE/localpycs",
+      "dir": true,
+      "size": 192
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE/warn-THE_HOMIE.txt",
+      "dir": false,
+      "size": 54311
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE/xref-THE_HOMIE.html",
+      "dir": false,
+      "size": 2921375
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/speech/faster-whisper-tiny.en/.cache",
+      "dir": true,
+      "size": 96
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/speech/faster-whisper-tiny.en/config.json",
+      "dir": false,
+      "size": 2317
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/speech/faster-whisper-tiny.en/model.bin",
+      "dir": false,
+      "size": 75537502
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/speech/faster-whisper-tiny.en/tokenizer.json",
+      "dir": false,
+      "size": 2128466
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/speech/faster-whisper-tiny.en/vocabulary.txt",
+      "dir": false,
+      "size": 422309
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/acceptance/__init__.py",
+      "dir": false,
+      "size": 259
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/acceptance/hardware.py",
+      "dir": false,
+      "size": 10482
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/acceptance/production.py",
+      "dir": false,
+      "size": 1454
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/ai/__init__.py",
+      "dir": false,
+      "size": 596
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/ai/base.py",
+      "dir": false,
+      "size": 1034
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/ai/benchmark.py",
+      "dir": false,
+      "size": 3266
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/ai/cloud.py",
+      "dir": false,
+      "size": 3227
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/ai/context.py",
+      "dir": false,
+      "size": 2102
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/ai/hardware.py",
+      "dir": false,
+      "size": 2054
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/ai/inference.py",
+      "dir": false,
+      "size": 3956
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/ai/inference_worker.py",
+      "dir": false,
+      "size": 3555
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/ai/model_loader.py",
+      "dir": false,
+      "size": 3210
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/ai/model_registry.py",
+      "dir": false,
+      "size": 6936
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/ai/offline.py",
+      "dir": false,
+      "size": 6964
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/ai/prompt.py",
+      "dir": false,
+      "size": 2373
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/ai/provider_manager.py",
+      "dir": false,
+      "size": 1124
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/ai/supervisor.py",
+      "dir": false,
+      "size": 8727
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/ai/switching.py",
+      "dir": false,
+      "size": 2946
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/analytics/__init__.py",
+      "dir": false,
+      "size": 550
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/analytics/tracker.py",
+      "dir": false,
+      "size": 1315
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/avatar/__init__.py",
+      "dir": false,
+      "size": 603
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/avatar/animation.py",
+      "dir": false,
+      "size": 1663
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/avatar/asset_manager.py",
+      "dir": false,
+      "size": 1708
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/avatar/controller.py",
+      "dir": false,
+      "size": 2844
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/avatar/interaction.py",
+      "dir": false,
+      "size": 1235
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/avatar/overlay.py",
+      "dir": false,
+      "size": 4160
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/avatar/registry.py",
+      "dir": false,
+      "size": 4015
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/avatar/state.py",
+      "dir": false,
+      "size": 2099
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/backup/__init__.py",
+      "dir": false,
+      "size": 557
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/backup/manager.py",
+      "dir": false,
+      "size": 7926
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/config/__init__.py",
+      "dir": false,
+      "size": 574
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/config/defaults.py",
+      "dir": false,
+      "size": 2552
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/config/loader.py",
+      "dir": false,
+      "size": 3375
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/conversation/__init__.py",
+      "dir": false,
+      "size": 520
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/conversation/controller.py",
+      "dir": false,
+      "size": 3285
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/core/__init__.py",
+      "dir": false,
+      "size": 577
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/core/app.py",
+      "dir": false,
+      "size": 9615
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/core/cli.py",
+      "dir": false,
+      "size": 9546
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/core/events.py",
+      "dir": false,
+      "size": 1915
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/core/fsutil.py",
+      "dir": false,
+      "size": 1230
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/core/paths.py",
+      "dir": false,
+      "size": 2402
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/core/storage_lock.py",
+      "dir": false,
+      "size": 2180
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/database/__init__.py",
+      "dir": false,
+      "size": 567
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/database/manager.py",
+      "dir": false,
+      "size": 9807
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/database/schema.py",
+      "dir": false,
+      "size": 7141
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/deployment/__init__.py",
+      "dir": false,
+      "size": 558
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/deployment/release.py",
+      "dir": false,
+      "size": 1355
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/desktop/__init__.py",
+      "dir": false,
+      "size": 454
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/desktop/application.py",
+      "dir": false,
+      "size": 20797
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/desktop/rendering.py",
+      "dir": false,
+      "size": 877
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/installer/__init__.py",
+      "dir": false,
+      "size": 575
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/installer/first_run.py",
+      "dir": false,
+      "size": 5811
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/installer/installer.py",
+      "dir": false,
+      "size": 2878
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/integrations/__init__.py",
+      "dir": false,
+      "size": 558
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/integrations/registry.py",
+      "dir": false,
+      "size": 14081
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/knowledge/__init__.py",
+      "dir": false,
+      "size": 207
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/knowledge/ingestor.py",
+      "dir": false,
+      "size": 9630
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/logging/__init__.py",
+      "dir": false,
+      "size": 564
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/logging/setup.py",
+      "dir": false,
+      "size": 2867
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/memory/__init__.py",
+      "dir": false,
+      "size": 604
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/memory/conversation.py",
+      "dir": false,
+      "size": 2509
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/memory/knowledge.py",
+      "dir": false,
+      "size": 2862
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/memory/long_term.py",
+      "dir": false,
+      "size": 10749
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/memory/manager.py",
+      "dir": false,
+      "size": 2803
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/memory/project.py",
+      "dir": false,
+      "size": 1998
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/memory/recovery.py",
+      "dir": false,
+      "size": 2365
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/memory/search.py",
+      "dir": false,
+      "size": 1780
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/memory/semantic.py",
+      "dir": false,
+      "size": 15515
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/memory/short_term.py",
+      "dir": false,
+      "size": 1350
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/monitoring/__init__.py",
+      "dir": false,
+      "size": 557
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/monitoring/health.py",
+      "dir": false,
+      "size": 4112
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/notifications/__init__.py",
+      "dir": false,
+      "size": 550
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/notifications/notifier.py",
+      "dir": false,
+      "size": 5180
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/personality/__init__.py",
+      "dir": false,
+      "size": 556
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/personality/loader.py",
+      "dir": false,
+      "size": 898
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/plugins/__init__.py",
+      "dir": false,
+      "size": 566
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/plugins/base.py",
+      "dir": false,
+      "size": 4615
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/plugins/manager.py",
+      "dir": false,
+      "size": 8367
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/recovery/__init__.py",
+      "dir": false,
+      "size": 583
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/recovery/manager.py",
+      "dir": false,
+      "size": 1662
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/security/__init__.py",
+      "dir": false,
+      "size": 585
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/security/encryption.py",
+      "dir": false,
+      "size": 1641
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/security/identity.py",
+      "dir": false,
+      "size": 3057
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/security/integrity.py",
+      "dir": false,
+      "size": 2300
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/security/key_manager.py",
+      "dir": false,
+      "size": 4890
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/security/secret_store.py",
+      "dir": false,
+      "size": 7466
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/security/secure_storage.py",
+      "dir": false,
+      "size": 1746
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/security/sqlcipher.py",
+      "dir": false,
+      "size": 14171
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/speech/__init__.py",
+      "dir": false,
+      "size": 570
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/speech/stt.py",
+      "dir": false,
+      "size": 1463
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/speech/tts.py",
+      "dir": false,
+      "size": 6278
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/telemetry/__init__.py",
+      "dir": false,
+      "size": 563
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/telemetry/collector.py",
+      "dir": false,
+      "size": 1310
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/updater/__init__.py",
+      "dir": false,
+      "size": 567
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/updater/updater.py",
+      "dir": false,
+      "size": 3337
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/usb/__init__.py",
+      "dir": false,
+      "size": 618
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/usb/detector.py",
+      "dir": false,
+      "size": 2137
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/usb/monitor.py",
+      "dir": false,
+      "size": 2075
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/usb/provisioner.py",
+      "dir": false,
+      "size": 1832
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/usb/session_recovery.py",
+      "dir": false,
+      "size": 1957
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/usb/sync.py",
+      "dir": false,
+      "size": 2461
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/usb/validator.py",
+      "dir": false,
+      "size": 2465
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/voice/__init__.py",
+      "dir": false,
+      "size": 595
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/voice/pipeline.py",
+      "dir": false,
+      "size": 8914
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/voice/recorder.py",
+      "dir": false,
+      "size": 1818
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/voice/vad.py",
+      "dir": false,
+      "size": 1106
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/src/companion/voice/wakeword.py",
+      "dir": false,
+      "size": 9067
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/databases/backups.db",
+      "dir": false,
+      "size": 20480
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/databases/conversations.db",
+      "dir": false,
+      "size": 28672
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/databases/knowledge.db",
+      "dir": false,
+      "size": 28672
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/databases/memory.db",
+      "dir": false,
+      "size": 36864
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/databases/projects.db",
+      "dir": false,
+      "size": 32768
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/databases/settings.db",
+      "dir": false,
+      "size": 32768
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/databases/telemetry.db",
+      "dir": false,
+      "size": 24576
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/databases/users.db",
+      "dir": false,
+      "size": 28672
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/personality/personality.json",
+      "dir": false,
+      "size": 233
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/usb/COMPANION/settings/settings.json",
+      "dir": false,
+      "size": 415
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/backups/pre_sqlcipher_20260928_053737/backups.db",
+      "dir": false,
+      "size": 20480
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/backups/pre_sqlcipher_20260928_053737/conversations.db",
+      "dir": false,
+      "size": 28672
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/backups/pre_sqlcipher_20260928_053737/knowledge.db",
+      "dir": false,
+      "size": 28672
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/backups/pre_sqlcipher_20260928_053737/memory.db",
+      "dir": false,
+      "size": 45056
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/backups/pre_sqlcipher_20260928_053737/projects.db",
+      "dir": false,
+      "size": 32768
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/backups/pre_sqlcipher_20260928_053737/settings.db",
+      "dir": false,
+      "size": 32768
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/backups/pre_sqlcipher_20260928_053737/telemetry.db",
+      "dir": false,
+      "size": 24576
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/user_data/backups/pre_sqlcipher_20260928_053737/users.db",
+      "dir": false,
+      "size": 28672
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE/localpycs/pyimod01_archive.pyc",
+      "dir": false,
+      "size": 4930
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE/localpycs/pyimod02_importers.pyc",
+      "dir": false,
+      "size": 31802
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE/localpycs/pyimod03_ctypes.pyc",
+      "dir": false,
+      "size": 6450
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/deployment/build/THE_HOMIE/localpycs/struct.pyc",
+      "dir": false,
+      "size": 305
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/Big-Homie/ai_companion_platform/models/speech/faster-whisper-tiny.en/.cache/huggingface",
+      "dir": true,
+      "size": 192
+    }
+  ]
+}
